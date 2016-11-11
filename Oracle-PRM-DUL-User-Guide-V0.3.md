@@ -3,3 +3,7 @@ ParnassusData Recovery Manager (PRM-DUL) is an enterprise Oracle database recove
  
  
 PRM-DUL has full rich GUI for any command. It is not necessary to learn script or master any skill in Oracle data structure. Recovery Wizard is integrated in the tool.
+
+
+
+![](http://www.askmaclean.com/wp-content/uploads/2014/12/PRM-DUL1.png)
